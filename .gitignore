@@ -1,0 +1,14 @@
+# General OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+[Dd]esktop.ini
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Project specific directories
+# Note: Further ignores are handled in the backend and frontend folders.

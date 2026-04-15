@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+python-multipart
+pypdf
+python-docx
+google-generativeai
+sqlalchemy
+python-jose[cryptography]
+passlib[bcrypt]
+bcrypt==3.2.0
+python-dotenv
